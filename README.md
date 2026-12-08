@@ -1,3 +1,5 @@
+> **Este jogo mudou:** agora faz parte do [Jogos ao Vivo](https://github.com/viniciuseliel-glitch/jogos) (site e servidor únicos). O site antigo só redireciona para https://viniciuseliel-glitch.github.io/jogos/cinco-letras/
+
 # Cinco Letras ao Vivo
 
 Jogo multiplayer em tempo real, feito para celular: todo mundo tenta descobrir **a mesma palavra de 5 letras**
