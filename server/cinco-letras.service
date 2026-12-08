@@ -1,0 +1,24 @@
+[Unit]
+Description=Cinco Letras - servidor do jogo (PeerJS)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=cincoletras
+Group=cincoletras
+WorkingDirectory=/opt/cinco-letras
+Environment=PEER_ID=cinco-letras-srv-t5w2qe
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/node /opt/cinco-letras/server.js
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadOnlyPaths=/opt/cinco-letras
+MemoryMax=512M
+
+[Install]
+WantedBy=multi-user.target
